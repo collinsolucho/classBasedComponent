@@ -1,11 +1,33 @@
 {
-  "name": "my-react-router-app",
-  "private": true,
+  "name": "react-class-component-demo",
+  "version": "1.0.0",
+  "description": "A React class component demonstration with state management, lifecycle methods, and interactive features",
+  "private": false,
   "type": "module",
+  "keywords": [
+    "react",
+    "class-component",
+    "state-management",
+    "lifecycle-methods",
+    "react-router",
+    "tailwindcss",
+    "demo"
+  ],
+  "author": "Collins Olucho",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/collinsolucho/react-class-component-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/collinsolucho/react-class-component-demo/issues"
+  },
+  "homepage": "https://github.com/collinsolucho/react-class-component-demo#readme",
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
-    "start": "react-router-serve ./build/server/index.js"
+    "start": "react-router-serve ./build/server/index.js",
+    "preview": "npm run build && npm run start"
   },
   "dependencies": {
     "@react-router/node": "^7.7.1",
@@ -20,5 +42,9 @@
     "@tailwindcss/vite": "^4.1.4",
     "tailwindcss": "^4.1.4",
     "vite": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
   }
 }
